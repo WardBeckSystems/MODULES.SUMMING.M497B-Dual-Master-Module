@@ -7,217 +7,6 @@
  "verified": null,
  "derived": false,
  "variant_of": null,
- "pins": [
-  {
-   "pin": "1",
-   "signal": "LEFT SUM IN",
-   "kind": "in",
-   "pair": "A1",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "2",
-   "signal": "RIGHT SUM IN",
-   "kind": "in",
-   "pair": "A2",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "4",
-   "signal": "LEFT LINE IN",
-   "kind": "in",
-   "pair": "B1",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "5",
-   "signal": "RIGHT LINE IN",
-   "kind": "in",
-   "pair": "B2",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "12",
-   "signal": "OUT LEFT",
-   "kind": "out",
-   "pair": "A3",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "14",
-   "signal": "VU OUT LEFT",
-   "kind": "out",
-   "pair": "B3",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "15",
-   "signal": "OUT RIGHT",
-   "kind": "out",
-   "pair": "A4",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "17",
-   "signal": "VU OUT RIGHT",
-   "kind": "out",
-   "pair": "B4",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "19",
-   "signal": "-25 V",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "20",
-   "signal": "COMMON",
-   "kind": "ground",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "21",
-   "signal": "+25 V",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "A",
-   "signal": "LEFT SUM IN",
-   "kind": "in",
-   "pair": "A1",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "B",
-   "signal": "RIGHT SUM IN",
-   "kind": "in",
-   "pair": "A2",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "D",
-   "signal": "LEFT LINE IN",
-   "kind": "in",
-   "pair": "B1",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "E",
-   "signal": "RIGHT LINE IN",
-   "kind": "in",
-   "pair": "B2",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "N",
-   "signal": "OUT LEFT",
-   "kind": "out",
-   "pair": "A3",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "R",
-   "signal": "VU OUT LEFT",
-   "kind": "out",
-   "pair": "B3",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "S",
-   "signal": "OUT RIGHT",
-   "kind": "out",
-   "pair": "A4",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "U",
-   "signal": "VU OUT RIGHT",
-   "kind": "out",
-   "pair": "B4",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M497B/M497B.rto144.json",
-   "page": 1
-  }
- ],
  "straps": [
   {
    "function": "Insert LEFT +",
@@ -266,5 +55,226 @@
  ],
  "sources": [
   "Engineering/RTO-144/M497B/M497B.rto144.json"
- ]
+ ],
+ "pins": [
+  {
+   "connector": "P2",
+   "pin": "1",
+   "signal": "Left Sum IN",
+   "kind": "in",
+   "port": "A1",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "2",
+   "signal": "Right SUM in",
+   "kind": "in",
+   "port": "A2",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "4",
+   "signal": "Left Line IN",
+   "kind": "in",
+   "port": "B1",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "5",
+   "signal": "Right Line in",
+   "kind": "in",
+   "port": "B2",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "6",
+   "signal": "JMP.8.6",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "7",
+   "signal": "JMP.7.9",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "8",
+   "signal": "JMP.8.6",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "9",
+   "signal": "JMP.7.9",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "12",
+   "signal": "OUT LEFT",
+   "kind": "out",
+   "port": "A3",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "14",
+   "signal": "VU OUT LEFT",
+   "kind": "out",
+   "port": "B3",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "15",
+   "signal": "OUT RIGHT",
+   "kind": "out",
+   "port": "A4",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "17",
+   "signal": "VU OUT RIGHT",
+   "kind": "out",
+   "port": "B4",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "19",
+   "signal": "VEE-AUDIO -25 V",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "20",
+   "signal": "COMMON",
+   "kind": "ground",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "21",
+   "signal": "VCC-AUDIO +25 V",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "A",
+   "signal": "Left Sum IN",
+   "kind": "in",
+   "port": "A1",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "B",
+   "signal": "Right SUM in",
+   "kind": "in",
+   "port": "A2",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "D",
+   "signal": "Left Line IN",
+   "kind": "in",
+   "port": "B1",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "E",
+   "signal": "Right Line in",
+   "kind": "in",
+   "port": "B2",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "F",
+   "signal": "JMP.F.J",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "H",
+   "signal": "JMP.H.K",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "J",
+   "signal": "JMP.F.J",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "K",
+   "signal": "JMP.H.K",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "N",
+   "signal": "OUT LEFT",
+   "kind": "out",
+   "port": "A3",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "R",
+   "signal": "VU OUT LEFT",
+   "kind": "out",
+   "port": "B3",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "S",
+   "signal": "OUT RIGHT",
+   "kind": "out",
+   "port": "A4",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "U",
+   "signal": "VU OUT RIGHT",
+   "kind": "out",
+   "port": "B4",
+   "polarity": "-"
+  }
+ ],
+ "built_from": {
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M497B/M497B.rto144.json"
+ }
 }

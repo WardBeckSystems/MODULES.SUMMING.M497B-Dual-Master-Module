@@ -9,7 +9,7 @@
     (property "Manufacturer" "Ward-Beck Systems Ltd." (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Category" "SUMMING" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Connector" "RTO-144" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M497B/M497B.rto144.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M497B-Dual-Master-Module/PINOUTS/M497B.rto144.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (symbol "M497B_0_1"
       (rectangle (start -20.32 43.18) (end 20.32 -43.18) (stroke (width 0.254) (type default) (color 91 58 140 1)) (fill (type color) (color 238 230 247 1)))
     )

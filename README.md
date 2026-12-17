@@ -13,6 +13,8 @@ Ward-Beck Systems M497B, 1983|16. Wiki page: [M497B on WBSps.ca](https://wardbec
 
 <!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1983 - M497B - P003 - 1-1.jpg](MANUALS/1983%20-%20M497B%20-%20P003%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
